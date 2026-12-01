@@ -45,7 +45,9 @@ Whether a threshold is enforced as a failing check in CI is not configured in th
 ## Platforms and versions in CI
 
 `.github/workflows/tests.yml` runs on Ubuntu, Windows and macOS. The matrix covers Python 3.11, 3.12, 3.13, 3.14
-and 3.15, with 3.11, 3.12 and 3.15 on all three systems and 3.13 and 3.14 on Ubuntu. A separate `core-coverage` job runs
+and 3.15, with 3.11, 3.12 and 3.15 on Windows and 3.11 to 3.15 on Ubuntu.
+macOS runs 3.12 on push, pull request and the weekly schedule; 3.11 and 3.15 on macOS run only on a manual
+(`workflow_dispatch`) run. A separate `core-coverage` job runs
 `tests/core` on all three systems with `--cov=protocolith.core --cov-branch --cov-fail-under=100`, so the 100% figure is
 enforced in CI; each platform-specific lock module is excluded on the other platforms by its own pragma.
 

@@ -8,7 +8,7 @@ on:
   pull_request:
   workflow_dispatch:
   schedule:
-    - cron: "17 4 * * 1"  # weekly: the full matrix, including every macOS Python version
+    - cron: "17 4 * * 1"  # weekly: the same matrix as a push, with one macOS Python version
 
 concurrency:
   group: tests-${{ github.event.pull_request.number || github.ref }}
@@ -102,10 +102,10 @@ jobs:
         if: steps.pytest.outcome == 'failure'
         run: exit 1
 
-  pytest-macos-weekly:
-    # The macOS runners are the scarce ones: a pull request runs one macOS Python version (pytest-extra, python 3.12 above)
-    # and the core coverage job; the other macOS versions run here, in the weekly scheduled run or on demand.
-    if: ${{ github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' }}
+  pytest-macos-full:
+    # The macOS runners are the scarce ones: push, pull request and the weekly run use one macOS Python version
+    # (pytest-extra, python 3.12 above) and the core coverage job; the other macOS versions run here, on demand only.
+    if: ${{ github.event_name == 'workflow_dispatch' }}
     name: pytest-extra (macos-latest, python ${{ matrix.python }})
     timeout-minutes: 30
     strategy:
