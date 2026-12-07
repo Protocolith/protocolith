@@ -63,7 +63,7 @@ jobs:
           cp -R docs/leqembi _site/leqembi
           python3 scripts/build_public_claim_atlas_v2.py --output _site/claims
           cp docs/atlas_home.html _site/index.html
-      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
       - name: Build documentation site into _site/docs
         run: |
           uv run --extra docs python scripts/build_docs_site.py
