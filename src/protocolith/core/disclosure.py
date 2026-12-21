@@ -112,7 +112,7 @@ def _protocol_selector(value: object, where: str) -> str:
 
 
 def _seq_list(value: object, where: str) -> frozenset[int]:
-    items = value if isinstance(value, list) else [value]
+    items: list[Any] = value if isinstance(value, list) else [value]
     if not items or not all(_uint(item) for item in items):
         raise _bad(f"{where}: seq must be a non-negative integer or a non-empty list of them")
     return frozenset(items)
