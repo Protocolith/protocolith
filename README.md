@@ -306,6 +306,17 @@ All take `--store DIR` (or `PROTOCOLITH_STORE`; default `.protocolith`) and, exc
   truncated ledger: see [anchor your results](docs/guides/anchor-your-results.md).
 - It does not show that a protocol is sound, that data is true, or that a result generalises.
 
+## Papers
+
+Preprints by the maintainer, not peer reviewed.
+
+- **Protocolith: Design and Tampering Evaluation of a Hash-Chained Ledger for Trial Records** (2026). [Zenodo](https://doi.org/10.5281/zenodo.25124703) · [SSRN](https://ssrn.com/abstract=7816383) · [SSRN DOI](https://doi.org/10.2139/ssrn.7816383).
+  The design of the ledger, its threat model and a tampering evaluation of release 0.7.0.
+
+Other research by the same author: [all preprints with DOIs and BibTeX](https://neozork.github.io/publications.html).
+
+To cite the software, use [CITATION.cff](CITATION.cff) or the [all-versions DOI](https://doi.org/10.5281/zenodo.24021995).
+
 ## Earlier name and unrelated works
 
 The project was published as ClaimBound Evidence until 0.5.0 and was renamed because unrelated works use a
