@@ -7,9 +7,9 @@ authors:
     given-names: "Rostyslav"
     orcid: "https://orcid.org/0009-0000-3773-5789"
 license: Apache-2.0
-doi: "10.5281/zenodo.24291830"
+doi: "10.5281/zenodo.24349997"
 version: "0.7.0"
-date-released: "2026-11-16"
+date-released: "2026-11-18"
 repository-code: "https://github.com/Protocolith/protocolith"
 abstract: >-
   Records, verifies and issues trial records: a protocol is frozen before a run, results
