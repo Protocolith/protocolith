@@ -313,10 +313,7 @@ Preprints by the maintainer, not peer reviewed.
 - **Protocolith: Design and Tampering Evaluation of a Hash-Chained Ledger for Trial Records** (2026). [Zenodo](https://doi.org/10.5281/zenodo.25124703) · [SSRN](https://ssrn.com/abstract=7816383) · [SSRN DOI](https://doi.org/10.2139/ssrn.7816383).
   The design of the ledger, its threat model and a tampering evaluation of release 0.7.0.
 
-Related research by the same author, with [every DOI and BibTeX](https://neozork.github.io/publications.html):
-
-- **The Alpha Readiness Level: A Calibrated Evidence Scale for Trading-Strategy Backtests** (2026). [Zenodo](https://doi.org/10.5281/zenodo.24630078) · [SSRN](https://ssrn.com/abstract=7764318) · [SSRN DOI](https://doi.org/10.2139/ssrn.7764318).
-- **Phantom Mean Reversion: How Rolling Hedge Ratios Manufacture Profits in Pairs-Trading Backtests** (2026). [Zenodo](https://doi.org/10.5281/zenodo.24561375) · [SSRN](https://ssrn.com/abstract=7757379) · [SSRN DOI](https://doi.org/10.2139/ssrn.7757379).
+Other research by the same author: [all preprints with DOIs and BibTeX](https://neozork.github.io/publications.html).
 
 To cite the software, use [CITATION.cff](CITATION.cff) or the [all-versions DOI](https://doi.org/10.5281/zenodo.24021995).
 
